@@ -6,6 +6,8 @@ prediction and candidate variant prioritisation". All paths in the code are
 relative to this directory. Nothing outside it is read, and a missing input
 raises an error naming the expected file.
 
+Model weights and processed input will be uploaded later.
+
 ## Layout
 
 ```
