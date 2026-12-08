@@ -1,0 +1,17 @@
+{
+  "drug": "INH",
+  "fold": 1,
+  "n_train": 16457,
+  "n_val": 4572,
+  "n_val_R": 1830,
+  "n_val_S": 2742,
+  "auroc": 0.961538,
+  "epochs_run": 38,
+  "best_epoch": 23,
+  "best_val_loss": 0.11755726486444473,
+  "seconds": 628.7,
+  "split_json": "/mnt/data/dengjiale/TBGF-main/experiments/comparing_3_exps_260712/shared_split/INH_final_fold1of5.json",
+  "auroc_train": 0.963685,
+  "auroc_val_recheck": 0.961634,
+  "val_recheck_matches": false
+}

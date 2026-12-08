@@ -1,0 +1,10 @@
+cohort,source_provenance,n_strains,n_with_any_drug_label
+main,who/global,6989,6989
+main,cryptic/global,5487,5487
+main,who,4566,4566
+main,cryptic/who/global,4193,4193
+main,cryptic,2029,2029
+main,global,1424,1424
+main,cryptic/who,218,218
+external,who/global,839,839
+external,who,2,2

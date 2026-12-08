@@ -1,0 +1,4 @@
+baseline,n_drugs,drugs,macro_auroc_TBGF,macro_auroc_baseline,macro_delta,delta_ci_low,delta_ci_high,p_two_sided,ci_excludes_0
+MDCNN,10,AMK;CPM;EMB;INH;LFX;MFX;OFX;PZA;RIF;SM,0.857,0.8382,0.0188,0.0037,0.0336,0.0172,yes
+TB-Profiler,10,AMK;CPM;EMB;INH;LFX;MFX;OFX;PZA;RIF;SM,0.857,0.8121,0.0449,0.0329,0.057,0.0,yes
+WHO v2,9,AMK;CPM;EMB;INH;LFX;MFX;PZA;RIF;SM,0.8621,0.814,0.0481,0.0356,0.0607,0.0,yes

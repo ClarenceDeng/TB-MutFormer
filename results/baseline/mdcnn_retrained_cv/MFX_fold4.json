@@ -1,0 +1,17 @@
+{
+  "drug": "MFX",
+  "fold": 4,
+  "n_train": 11178,
+  "n_val": 3105,
+  "n_val_R": 432,
+  "n_val_S": 2673,
+  "auroc": 0.938643,
+  "epochs_run": 81,
+  "best_epoch": 66,
+  "best_val_loss": 0.06212898716330528,
+  "seconds": 869.6,
+  "split_json": "/mnt/data/dengjiale/TBGF-main/experiments/comparing_3_exps_260712/shared_split/MFX_final_fold4of5.json",
+  "auroc_train": 0.940607,
+  "auroc_val_recheck": 0.938643,
+  "val_recheck_matches": true
+}

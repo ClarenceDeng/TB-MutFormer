@@ -1,0 +1,12 @@
+﻿# Table S19 | STARD cross-tabulation and threshold-dependent accuracy of TB-MutFormer on the PRJEB2138 external cohort. The index test is the frozen full-event model at a fixed probability threshold of 0·5; the reference standard is the phenotypic drug-susceptibility label recorded by the contributing study. TP=true positive, FP=false positive, FN=false negative, TN=true negative. Sensitivity and specificity were computed within the reference-standard groups; PPV and NPV within the index-test result groups. All intervals are 95% Wilson score intervals. AUROC and its interval (DeLong) are repeated from Supplementary Table S6. Only isolates with a susceptible or resistant reference label are included; intermediate, conflicting and unlabelled records were excluded.
+Drug,n,n_susceptible,n_resistant,TP,FP,FN,TN,Sensitivity (95% CI),Specificity (95% CI),PPV (95% CI),NPV (95% CI),AUROC (95% CI)
+RIF,841,419,422,391,14,31,405,0.927 (0.898-0.948),0.967 (0.945-0.980),0.965 (0.943-0.979),0.929 (0.901-0.949),0.958 (0.940-0.973)
+INH,840,318,522,499,5,23,313,0.956 (0.935-0.970),0.984 (0.964-0.993),0.990 (0.977-0.996),0.932 (0.899-0.954),0.979 (0.967-0.989)
+EMB,841,599,242,217,176,25,423,0.897 (0.852-0.929),0.706 (0.668-0.741),0.552 (0.503-0.601),0.944 (0.919-0.962),0.850 (0.821-0.878)
+PZA,837,674,163,127,163,36,511,0.779 (0.709-0.836),0.758 (0.724-0.789),0.438 (0.382-0.495),0.934 (0.910-0.952),0.767 (0.718-0.810)
+LFX,422,305,117,79,9,38,296,0.675 (0.586-0.753),0.970 (0.945-0.984),0.898 (0.817-0.945),0.886 (0.848-0.916),0.831 (0.769-0.881)
+MFX,377,276,101,72,12,29,264,0.713 (0.618-0.792),0.957 (0.926-0.975),0.857 (0.767-0.916),0.901 (0.861-0.930),0.838 (0.772-0.897)
+OFX,424,305,119,79,10,40,295,0.664 (0.575-0.742),0.967 (0.941-0.982),0.888 (0.805-0.938),0.881 (0.841-0.911),0.811 (0.754-0.860)
+AMK,425,366,59,35,41,24,325,0.593 (0.466-0.709),0.888 (0.852-0.916),0.461 (0.353-0.572),0.931 (0.900-0.953),0.794 (0.725-0.867)
+CPM,425,357,68,34,16,34,341,0.500 (0.384-0.616),0.955 (0.928-0.972),0.680 (0.542-0.792),0.909 (0.876-0.934),0.803 (0.729-0.861)
+SM,841,361,480,454,63,26,298,0.946 (0.922-0.963),0.825 (0.783-0.861),0.878 (0.847-0.904),0.920 (0.885-0.945),0.940 (0.924-0.956)

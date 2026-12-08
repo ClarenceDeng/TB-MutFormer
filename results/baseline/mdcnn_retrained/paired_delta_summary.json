@@ -1,0 +1,11 @@
+{
+  "method": "paired per-sample bootstrap, 10000 resamples, seed 42",
+  "baseline": "MD-CNN retrained on the 24,906-strain development cohort (A′-TBGF)",
+  "macro_TBMF": 0.857,
+  "macro_MDCNN_retrained": 0.8195,
+  "macro_delta": 0.0375,
+  "macro_ci_low": 0.0212,
+  "macro_ci_high": 0.0538,
+  "macro_p": 0.0,
+  "n_drugs": 10
+}

@@ -1,0 +1,33 @@
+# Joint interpretability analysis on the frozen full-AF model.
+# Performance evaluation keeps PRJEB2138 as a held-out test set; this analysis
+# attributes the already-trained model over development and PRJEB2138 samples
+# together and does not update any weight.
+# Run the stages in order. Each reads the output of the one before it.
+
+# 1. Per-strain mutation importance.
+python -u code/analysis/analyze.py \
+    --experiment_dir ${TBGF_ROOT}/models/fullaf \
+    --data_root ${TBGF_ROOT}/data \
+    --dataset final --split all --drug DRUG
+
+# 2. Single-mutation and pairwise combination effects.
+python -u code/analysis/analyze_mutcomb.py \
+    --experiment_dir ${TBGF_ROOT}/models/fullaf \
+    --data_root ${TBGF_ROOT}/data \
+    --dataset final --split all --drug DRUG
+
+# 3. Comparison against the WHO mutation catalogue.
+python -u code/analysis/analyze_who.py \
+    --experiment_dir ${TBGF_ROOT}/models/fullaf \
+    --dataset final --split all
+
+# 4. Candidate mutations not in the catalogue.
+python -u code/analysis/analyze_noval.py \
+    --experiment_dir ${TBGF_ROOT}/models/fullaf \
+    --data_root ${TBGF_ROOT}/data \
+    --dataset final --split all
+
+# 5. Combination and conditional analyses.
+python -u code/analysis/analyze_additional.py \
+    --experiment_dir ${TBGF_ROOT}/models/fullaf \
+    --dataset final --split all

@@ -1,0 +1,16 @@
+# External evaluation on PRJEB2138 (841 strains).
+# VARIANT is fullaf or afge75. The checkpoint is the one written by the matching
+# full-training run. For VARIANT=afge75, append:
+#     --mutation_af_min 0.75 --mutation_af_filter_missing drop
+# Reported for: AMK CPM EMB INH LFX MFX OFX PZA RIF SM
+
+python -u code/tbmutformer/predict.py \
+    --experiment_dir ${TBGF_ROOT}/models/VARIANT \
+    --data_root ${TBGF_ROOT}/data \
+    --drug DRUG \
+    --dataset final \
+    --eval_split all \
+    --model_path ${TBGF_ROOT}/models/VARIANT/model_weights/DRUG_final_CHECKPOINT.pth \
+    --label_files ${TBGF_ROOT}/data/final_result_external_PRJEB2138.csv \
+    --data_dirs ${TBGF_ROOT}/data/final_processed_input_rebuilt/samples \
+    --output_dir ${TBGF_ROOT}/results/external_PRJEB2138/VARIANT/DRUG

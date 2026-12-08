@@ -1,0 +1,17 @@
+{
+  "drug": "AMK",
+  "fold": 4,
+  "n_train": 11272,
+  "n_val": 3131,
+  "n_val_R": 238,
+  "n_val_S": 2893,
+  "auroc": 0.885444,
+  "epochs_run": 43,
+  "best_epoch": 28,
+  "best_val_loss": 0.04753575474023819,
+  "seconds": 889.5,
+  "split_json": "/mnt/data/dengjiale/TBGF-main/experiments/comparing_3_exps_260712/shared_split/AMK_final_fold4of5.json",
+  "auroc_train": 0.900803,
+  "auroc_val_recheck": 0.885444,
+  "val_recheck_matches": true
+}

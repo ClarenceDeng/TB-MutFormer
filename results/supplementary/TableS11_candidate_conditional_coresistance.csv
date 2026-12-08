@@ -1,0 +1,10 @@
+﻿drug,gene,mutation,confounder,crude_carrier_R/n,crude_noncarrier_R/n,RD_crude,OR_crude,n_carrier_in_C=S,carrier_R_in_C=S,RD_in_C=S,n_carrier_in_C=R,carrier_R_in_C=R,RD_in_C=R,OR_MH,z_MH,p_MH,n_strata_used,verdict
+AMK,embB,embB:p.Cys361Ser,RIF,1/5,1246/16075,0.1225,3.966,4,0,-0.0108,1,1,0.8441,19.584,1.918,5.510e-02,2,no_support_in_RIF-S(coresist_marker?)
+AMK,embB,embB:p.Cys361Ser,INH,1/5,1246/16075,0.1225,3.966,4,0,-0.0088,1,1,0.8654,24.468,2.132,3.303e-02,2,no_support_in_INH-S(coresist_marker?)
+CPM,rpoB,rpoB:p.His445Arg,INH,9/49,689/8081,0.0984,2.515,4,0,-0.0035,40,9,0.0989,2.005,1.861,6.272e-02,2,no_support_in_INH-S(coresist_marker?)
+CPM,rpoB,rpoB:p.His445Arg,EMB,9/49,689/8081,0.0984,2.515,16,1,0.0306,20,8,0.2199,2.85,2.608,9.101e-03,2,independent_signal_in_EMB-S
+INH,ahpC,ahpC:c.-57C>T,RIF,24/24,9647/23674,0.5925,71.246,4,4,0.8661,20,20,0.0547,,,,2,independent_signal_in_RIF-S
+INH,ahpC,ahpC:c.-77T>G,RIF,9/9,9662/23689,0.5921,27.583,0,0,,9,9,0.0546,,,,1,not_testable_in_RIF-S(no_RIF-S_carriers)
+INH,ahpC,ahpC:c.-54C>T,RIF,22/23,9649/23675,0.549,21.804,5,4,0.6661,18,18,0.0547,33.221,3.512,4.441e-04,2,independent_signal_in_RIF-S
+PZA,Rv3008,Rv3008:c.-229A>C,RIF,5/10,1670/9754,0.3288,4.84,4,2,0.4768,6,3,0.011,2.305,1.564,1.177e-01,2,independent_signal_in_RIF-S
+PZA,Rv3008,Rv3008:c.-229A>C,INH,5/10,1670/9754,0.3288,4.84,4,2,0.4816,6,3,0.065,2.728,1.861,6.269e-02,2,independent_signal_in_INH-S

@@ -1,0 +1,17 @@
+{
+  "drug": "PZA",
+  "fold": 2,
+  "n_train": 6427,
+  "n_val": 1786,
+  "n_val_R": 303,
+  "n_val_S": 1483,
+  "auroc": 0.941575,
+  "epochs_run": 100,
+  "best_epoch": 97,
+  "best_val_loss": 0.09443148225545883,
+  "seconds": 696.0,
+  "split_json": "/mnt/data/dengjiale/TBGF-main/experiments/comparing_3_exps_260712/shared_split/PZA_final_fold2of5.json",
+  "auroc_train": 0.943042,
+  "auroc_val_recheck": 0.941575,
+  "val_recheck_matches": true
+}

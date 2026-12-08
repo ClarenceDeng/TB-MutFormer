@@ -1,0 +1,40 @@
+{
+  "scheme": "A′-TBGF：按 TBGF-main 的 fulltrain_all 划分从零重训 MD-CNN",
+  "admission": {
+    "min_frs": 0.75,
+    "min_dp": 20,
+    "note": "Green et al. 2022 Nat Commun"
+  },
+  "train_cohort": {
+    "source": "TBGF-main shared_split/*_final_fulltrain_all.json（18 药的并集）",
+    "n_union": "见 codes/runs_summary.json",
+    "note": "PRJEB2138 的 841 株已从该划分中剔除；标签按逐药成员 mask"
+  },
+  "official_final_params": {
+    "filter_size": 12,
+    "N_epochs": 250,
+    "batch_size": 128,
+    "lr": 0.00012340980408667956
+  },
+  "run": {
+    "epochs": 250,
+    "batch": 128,
+    "val_frac": 0.1,
+    "seed": 1,
+    "n_train": 22415,
+    "n_val": 2490,
+    "train_seconds": 2405.5,
+    "epochs_run": 110,
+    "patience": 20,
+    "best_val_loss": 0.07621230185031891,
+    "best_epoch": 90
+  },
+  "not_used": "MD-CNN 官方训练数据（set1_original_10202）未参与训练",
+  "pred": {
+    "external_2138": {
+      "n": 841,
+      "forward_seconds": 5.335,
+      "samples_per_sec_forward": 157.7
+    }
+  }
+}

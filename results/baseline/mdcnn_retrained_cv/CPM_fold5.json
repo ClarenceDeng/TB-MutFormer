@@ -1,0 +1,17 @@
+{
+  "drug": "CPM",
+  "fold": 5,
+  "n_train": 5548,
+  "n_val": 1541,
+  "n_val_R": 126,
+  "n_val_S": 1415,
+  "auroc": 0.8804,
+  "epochs_run": 50,
+  "best_epoch": 35,
+  "best_val_loss": 0.07641706615686417,
+  "seconds": 301.7,
+  "split_json": "/mnt/data/dengjiale/TBGF-main/experiments/comparing_3_exps_260712/shared_split/CPM_final_fold5of5.json",
+  "auroc_train": 0.869528,
+  "auroc_val_recheck": 0.8804,
+  "val_recheck_matches": true
+}

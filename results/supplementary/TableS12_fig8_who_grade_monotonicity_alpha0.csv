@@ -1,0 +1,7 @@
+who_rank,who_grade,n_events,mean_abs_importance,se
+1,1 Assoc-R,95,0.563354,0.015681
+2,2 Assoc-R (interim),26,0.226984,0.040855
+3,3 Uncertain,1205,0.021093,0.001892
+4,4 Not-assoc (interim),543,0.004983,0.001103
+5,5 Not-assoc,365,0.005579,0.000736
+SPEARMAN,rho=-0.2730; p=1.76e-39; n=2234,2234,-0.273016,

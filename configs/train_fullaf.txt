@@ -1,0 +1,19 @@
+# Full-AF model, trained on all development samples (18 drugs).
+# This is the model reported in the main text.
+# Replace DRUG with one of: AMK BDQ CFZ CPM DLM EMB ETO INH KAN LFX LZD MFX OFX PAS PTO PZA RIF SM
+# Run from the repository root. Set TBGF_ROOT to the directory that contains data/ and code/.
+
+python -u code/tbmutformer/main.py \
+    --drug DRUG \
+    --dataset final \
+    --data_root ${TBGF_ROOT}/data \
+    --label_file ${TBGF_ROOT}/data/final_result.csv \
+    --epochs 20 \
+    --fixed_epochs 20 \
+    --exp_root ${TBGF_ROOT}/models/fullaf \
+    --split_ids_file ${TBGF_ROOT}/data/splits/DRUG_final_fulltrain_all.json \
+    --output_suffix _alpha0_noaux_mic010_fulltrain_fixed20ep \
+    --skip_internal_post_eval \
+    --disable_lineage_aux \
+    --disable_disruption_aux \
+    --mic_aux_weight 0.1

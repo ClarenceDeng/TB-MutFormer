@@ -1,0 +1,17 @@
+{
+  "drug": "OFX",
+  "fold": 2,
+  "n_train": 4516,
+  "n_val": 1255,
+  "n_val_R": 334,
+  "n_val_S": 921,
+  "auroc": 0.943492,
+  "epochs_run": 57,
+  "best_epoch": 42,
+  "best_val_loss": 0.09386216104030609,
+  "seconds": 282.0,
+  "split_json": "/mnt/data/dengjiale/TBGF-main/experiments/comparing_3_exps_260712/shared_split/OFX_final_fold2of5.json",
+  "auroc_train": 0.955585,
+  "auroc_val_recheck": 0.943489,
+  "val_recheck_matches": false
+}

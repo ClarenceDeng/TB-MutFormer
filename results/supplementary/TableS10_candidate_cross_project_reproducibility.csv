@@ -1,0 +1,7 @@
+﻿drug,gene,mutation,n_projects_with>=2_carriers,n_projects_positive_direction,reproducibility,total_carriers_evaluated,per_project_riskdiff
+AMK,embB,embB:p.Cys361Ser,1,1,1/1,5,CRyPTIC_compendium:n5:rd0.118
+CPM,rpoB,rpoB:p.His445Arg,3,3,3/3,47,CRyPTIC_compendium:n39:rd0.077; PRJEB41116:n6:rd0.136; PRJEB21809:n2:rd0.347
+INH,ahpC,ahpC:c.-57C>T,1,1,1/1,21,CRyPTIC_compendium:n21:rd0.467
+INH,ahpC,ahpC:c.-77T>G,1,1,1/1,9,CRyPTIC_compendium:n9:rd0.467
+INH,ahpC,ahpC:c.-54C>T,1,1,1/1,19,CRyPTIC_compendium:n19:rd0.467
+PZA,Rv3008,Rv3008:c.-229A>C,1,1,1/1,10,CRyPTIC_compendium:n10:rd0.177

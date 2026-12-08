@@ -1,0 +1,17 @@
+{
+  "drug": "EMB",
+  "fold": 2,
+  "n_train": 14571,
+  "n_val": 4048,
+  "n_val_R": 718,
+  "n_val_S": 3330,
+  "auroc": 0.967834,
+  "epochs_run": 74,
+  "best_epoch": 59,
+  "best_val_loss": 0.06624597311019897,
+  "seconds": 1354.6,
+  "split_json": "/mnt/data/dengjiale/TBGF-main/experiments/comparing_3_exps_260712/shared_split/EMB_final_fold2of5.json",
+  "auroc_train": 0.968789,
+  "auroc_val_recheck": 0.967616,
+  "val_recheck_matches": false
+}

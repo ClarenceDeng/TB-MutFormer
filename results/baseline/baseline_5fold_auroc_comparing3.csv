@@ -1,0 +1,391 @@
+﻿tool_key,tool_label,split,fold,drug,auroc
+tb-profiler,TB-Profiler,train,1,AMK,0.8917521501831333
+tb-profiler,TB-Profiler,train,2,AMK,0.8914424078743782
+tb-profiler,TB-Profiler,train,3,AMK,0.8853660200267387
+tb-profiler,TB-Profiler,train,4,AMK,0.8925105272252689
+tb-profiler,TB-Profiler,train,5,AMK,0.889136631106018
+tb-profiler,TB-Profiler,val,1,AMK,0.8831752877333868
+tb-profiler,TB-Profiler,val,2,AMK,0.884421136120418
+tb-profiler,TB-Profiler,val,3,AMK,0.9087074857595995
+tb-profiler,TB-Profiler,val,4,AMK,0.880186744590681
+tb-profiler,TB-Profiler,val,5,AMK,0.893655941464038
+tb-profiler,TB-Profiler,train,1,CPM,0.8642429468842896
+tb-profiler,TB-Profiler,train,2,CPM,0.8619054630097033
+tb-profiler,TB-Profiler,train,3,CPM,0.8731918503561612
+tb-profiler,TB-Profiler,train,4,CPM,0.8669541196926356
+tb-profiler,TB-Profiler,train,5,CPM,0.8657853777553425
+tb-profiler,TB-Profiler,val,1,CPM,0.8751079701609736
+tb-profiler,TB-Profiler,val,2,CPM,0.884457905659319
+tb-profiler,TB-Profiler,val,3,CPM,0.839312356273487
+tb-profiler,TB-Profiler,val,4,CPM,0.8642632789275898
+tb-profiler,TB-Profiler,val,5,CPM,0.8689382466767626
+tb-profiler,TB-Profiler,train,1,EMB,0.9348004363248266
+tb-profiler,TB-Profiler,train,2,EMB,0.9332084261962311
+tb-profiler,TB-Profiler,train,3,EMB,0.9344221835075494
+tb-profiler,TB-Profiler,train,4,EMB,0.9339468779123952
+tb-profiler,TB-Profiler,train,5,EMB,0.9321979110772215
+tb-profiler,TB-Profiler,val,1,EMB,0.9293754757543059
+tb-profiler,TB-Profiler,val,2,EMB,0.9357386634545409
+tb-profiler,TB-Profiler,val,3,EMB,0.9308899428676587
+tb-profiler,TB-Profiler,val,4,EMB,0.9327836204405242
+tb-profiler,TB-Profiler,val,5,EMB,0.9397904180330959
+tb-profiler,TB-Profiler,train,1,INH,0.9544449281466727
+tb-profiler,TB-Profiler,train,2,INH,0.9548322394552025
+tb-profiler,TB-Profiler,train,3,INH,0.9562442809181249
+tb-profiler,TB-Profiler,train,4,INH,0.9541084443095805
+tb-profiler,TB-Profiler,train,5,INH,0.9536026328165386
+tb-profiler,TB-Profiler,val,1,INH,0.9554525235857516
+tb-profiler,TB-Profiler,val,2,INH,0.9539034568521242
+tb-profiler,TB-Profiler,val,3,INH,0.9482560294627591
+tb-profiler,TB-Profiler,val,4,INH,0.9568004182553631
+tb-profiler,TB-Profiler,val,5,INH,0.9588228140581296
+tb-profiler,TB-Profiler,train,1,LFX,0.9253775760546187
+tb-profiler,TB-Profiler,train,2,LFX,0.9231328652177764
+tb-profiler,TB-Profiler,train,3,LFX,0.9203542163956827
+tb-profiler,TB-Profiler,train,4,LFX,0.9218337769890566
+tb-profiler,TB-Profiler,train,5,LFX,0.9256602555290333
+tb-profiler,TB-Profiler,val,1,LFX,0.9148419367747099
+tb-profiler,TB-Profiler,val,2,LFX,0.9238255302120849
+tb-profiler,TB-Profiler,val,3,LFX,0.9349323258086497
+tb-profiler,TB-Profiler,val,4,LFX,0.929019535223286
+tb-profiler,TB-Profiler,val,5,LFX,0.9137271463466462
+tb-profiler,TB-Profiler,train,1,MFX,0.9080182613168724
+tb-profiler,TB-Profiler,train,2,MFX,0.912694482008832
+tb-profiler,TB-Profiler,train,3,MFX,0.9072493350367857
+tb-profiler,TB-Profiler,train,4,MFX,0.9074453353099244
+tb-profiler,TB-Profiler,train,5,MFX,0.9040268241224757
+tb-profiler,TB-Profiler,val,1,MFX,0.9073687151516625
+tb-profiler,TB-Profiler,val,2,MFX,0.888666760194538
+tb-profiler,TB-Profiler,val,3,MFX,0.9104353722409277
+tb-profiler,TB-Profiler,val,4,MFX,0.909652076318743
+tb-profiler,TB-Profiler,val,5,MFX,0.923318836513281
+tb-profiler,TB-Profiler,train,1,OFX,0.9279839289373453
+tb-profiler,TB-Profiler,train,2,OFX,0.926351778737242
+tb-profiler,TB-Profiler,train,3,OFX,0.9253992230412821
+tb-profiler,TB-Profiler,train,4,OFX,0.9288394652348626
+tb-profiler,TB-Profiler,train,5,OFX,0.9310121974456177
+tb-profiler,TB-Profiler,val,1,OFX,0.9276524983776768
+tb-profiler,TB-Profiler,val,2,OFX,0.9341804989369795
+tb-profiler,TB-Profiler,val,3,OFX,0.9379969702289233
+tb-profiler,TB-Profiler,val,4,OFX,0.9242254621192397
+tb-profiler,TB-Profiler,val,5,OFX,0.9155298099453266
+tb-profiler,TB-Profiler,train,1,PZA,0.8770301771329548
+tb-profiler,TB-Profiler,train,2,PZA,0.8793429895027572
+tb-profiler,TB-Profiler,train,3,PZA,0.8781939111584179
+tb-profiler,TB-Profiler,train,4,PZA,0.8807575386055739
+tb-profiler,TB-Profiler,train,5,PZA,0.8818286308187002
+tb-profiler,TB-Profiler,val,1,PZA,0.8890116590890379
+tb-profiler,TB-Profiler,val,2,PZA,0.8797849778234736
+tb-profiler,TB-Profiler,val,3,PZA,0.8843884108193076
+tb-profiler,TB-Profiler,val,4,PZA,0.8741174815681477
+tb-profiler,TB-Profiler,val,5,PZA,0.8698249029843748
+tb-profiler,TB-Profiler,train,1,RIF,0.9559010050097687
+tb-profiler,TB-Profiler,train,2,RIF,0.9549659605048073
+tb-profiler,TB-Profiler,train,3,RIF,0.9548401092049105
+tb-profiler,TB-Profiler,train,4,RIF,0.9536367315065056
+tb-profiler,TB-Profiler,train,5,RIF,0.9541779224128988
+tb-profiler,TB-Profiler,val,1,RIF,0.9499175271419963
+tb-profiler,TB-Profiler,val,2,RIF,0.9536575308188048
+tb-profiler,TB-Profiler,val,3,RIF,0.954161176987264
+tb-profiler,TB-Profiler,val,4,RIF,0.9589718173996369
+tb-profiler,TB-Profiler,val,5,RIF,0.9568105725372004
+tb-profiler,TB-Profiler,train,1,SM,0.8449284109108156
+tb-profiler,TB-Profiler,train,2,SM,0.8448993038435855
+tb-profiler,TB-Profiler,train,3,SM,0.8461801863561395
+tb-profiler,TB-Profiler,train,4,SM,0.8442548358593135
+tb-profiler,TB-Profiler,train,5,SM,0.846237858583623
+tb-profiler,TB-Profiler,val,1,SM,0.8467872594879072
+tb-profiler,TB-Profiler,val,2,SM,0.8469033782325812
+tb-profiler,TB-Profiler,val,3,SM,0.8417813529753828
+tb-profiler,TB-Profiler,val,4,SM,0.8494767249222455
+tb-profiler,TB-Profiler,val,5,SM,0.8415470511946892
+who-v2,WHO-v2,train,1,AMK,0.8918412840068025
+who-v2,WHO-v2,train,2,AMK,0.8915777895229687
+who-v2,WHO-v2,train,3,AMK,0.8853846643565887
+who-v2,WHO-v2,train,4,AMK,0.8926768255527362
+who-v2,WHO-v2,train,5,AMK,0.8892686420561513
+who-v2,WHO-v2,val,1,AMK,0.8833837796226149
+who-v2,WHO-v2,val,2,AMK,0.8844342579875721
+who-v2,WHO-v2,val,3,AMK,0.9091809554793229
+who-v2,WHO-v2,val,4,AMK,0.8800807222301295
+who-v2,WHO-v2,val,5,AMK,0.8936748221583829
+who-v2,WHO-v2,train,1,CPM,0.859086495316619
+who-v2,WHO-v2,train,2,CPM,0.8559991797072187
+who-v2,WHO-v2,train,3,CPM,0.8674524300297267
+who-v2,WHO-v2,train,4,CPM,0.8633970637725055
+who-v2,WHO-v2,train,5,CPM,0.8588390052723092
+who-v2,WHO-v2,val,1,CPM,0.8684951483538056
+who-v2,WHO-v2,val,2,CPM,0.8807700936676202
+who-v2,WHO-v2,val,3,CPM,0.8350131807728981
+who-v2,WHO-v2,val,4,CPM,0.85124796679567
+who-v2,WHO-v2,val,5,CPM,0.8694486510740927
+who-v2,WHO-v2,train,1,EMB,0.9069735720040598
+who-v2,WHO-v2,train,2,EMB,0.9039301278630547
+who-v2,WHO-v2,train,3,EMB,0.9087799777129045
+who-v2,WHO-v2,train,4,EMB,0.9063221397991512
+who-v2,WHO-v2,train,5,EMB,0.9052988986897033
+who-v2,WHO-v2,val,1,EMB,0.9034628639781843
+who-v2,WHO-v2,val,2,EMB,0.9155788100077794
+who-v2,WHO-v2,val,3,EMB,0.8962125774799868
+who-v2,WHO-v2,val,4,EMB,0.9060085189792302
+who-v2,WHO-v2,val,5,EMB,0.9101059218214029
+who-v2,WHO-v2,train,1,INH,0.9478444836552908
+who-v2,WHO-v2,train,2,INH,0.9483827029162859
+who-v2,WHO-v2,train,3,INH,0.9492329352389105
+who-v2,WHO-v2,train,4,INH,0.948695832903579
+who-v2,WHO-v2,train,5,INH,0.9472359081291671
+who-v2,WHO-v2,val,1,INH,0.9500131530174216
+who-v2,WHO-v2,val,2,INH,0.9478633321774621
+who-v2,WHO-v2,val,3,INH,0.9444434480037307
+who-v2,WHO-v2,val,4,INH,0.946602552522194
+who-v2,WHO-v2,val,5,INH,0.9524347940502749
+who-v2,WHO-v2,train,1,LFX,0.9254513294709199
+who-v2,WHO-v2,train,2,LFX,0.9232853069909951
+who-v2,WHO-v2,train,3,LFX,0.9203773573115716
+who-v2,WHO-v2,train,4,LFX,0.9211478602463644
+who-v2,WHO-v2,train,5,LFX,0.9250129764091798
+who-v2,WHO-v2,val,1,LFX,0.913453381352541
+who-v2,WHO-v2,val,2,LFX,0.922127184207016
+who-v2,WHO-v2,val,3,LFX,0.9337632898736175
+who-v2,WHO-v2,val,4,LFX,0.930669174820498
+who-v2,WHO-v2,val,5,LFX,0.9152182500164865
+who-v2,WHO-v2,train,1,MFX,0.9084272563165954
+who-v2,WHO-v2,train,2,MFX,0.9126392748590972
+who-v2,WHO-v2,train,3,MFX,0.9080916028219492
+who-v2,WHO-v2,train,4,MFX,0.9083563209695492
+who-v2,WHO-v2,train,5,MFX,0.9047910329509518
+who-v2,WHO-v2,val,1,MFX,0.9085982226371677
+who-v2,WHO-v2,val,2,MFX,0.8917250349863519
+who-v2,WHO-v2,val,3,MFX,0.9100002078397139
+who-v2,WHO-v2,val,4,MFX,0.9088947603608097
+who-v2,WHO-v2,val,5,MFX,0.9230980068171426
+who-v2,WHO-v2,train,1,PZA,0.8805205898445408
+who-v2,WHO-v2,train,2,PZA,0.8860588182472767
+who-v2,WHO-v2,train,3,PZA,0.883965103124669
+who-v2,WHO-v2,train,4,PZA,0.8884498838071142
+who-v2,WHO-v2,train,5,PZA,0.883228309268124
+who-v2,WHO-v2,val,1,PZA,0.9001266276324194
+who-v2,WHO-v2,val,2,PZA,0.8780291043264812
+who-v2,WHO-v2,val,3,PZA,0.8863499350252084
+who-v2,WHO-v2,val,4,PZA,0.8683691104035582
+who-v2,WHO-v2,val,5,PZA,0.8893061764009771
+who-v2,WHO-v2,train,1,RIF,0.9445464609593137
+who-v2,WHO-v2,train,2,RIF,0.9444768693861789
+who-v2,WHO-v2,train,3,RIF,0.9438317875528457
+who-v2,WHO-v2,train,4,RIF,0.9422134060178767
+who-v2,WHO-v2,train,5,RIF,0.9428953240433537
+who-v2,WHO-v2,val,1,RIF,0.9397644927536232
+who-v2,WHO-v2,val,2,RIF,0.9400598289943588
+who-v2,WHO-v2,val,3,RIF,0.9426240199432818
+who-v2,WHO-v2,val,4,RIF,0.9490913693112869
+who-v2,WHO-v2,val,5,RIF,0.9463853254750213
+who-v2,WHO-v2,train,1,SM,0.8524195063784505
+who-v2,WHO-v2,train,2,SM,0.8495786223058951
+who-v2,WHO-v2,train,3,SM,0.8515153001956522
+who-v2,WHO-v2,train,4,SM,0.8494676712960295
+who-v2,WHO-v2,train,5,SM,0.8485710271429049
+who-v2,WHO-v2,val,1,SM,0.8419093578907717
+who-v2,WHO-v2,val,2,SM,0.8532057916738288
+who-v2,WHO-v2,val,3,SM,0.8454843523134146
+who-v2,WHO-v2,val,4,SM,0.8537136329770388
+who-v2,WHO-v2,val,5,SM,0.8573031382117395
+md-cnn,MD-CNN,train,1,AMK,0.902942
+md-cnn,MD-CNN,val,1,AMK,0.880207
+md-cnn,MD-CNN,train,2,AMK,0.903978
+md-cnn,MD-CNN,val,2,AMK,0.885648
+md-cnn,MD-CNN,train,3,AMK,0.896278
+md-cnn,MD-CNN,val,3,AMK,0.899791
+md-cnn,MD-CNN,train,4,AMK,0.900803
+md-cnn,MD-CNN,val,4,AMK,0.885444
+md-cnn,MD-CNN,train,5,AMK,0.907344
+md-cnn,MD-CNN,val,5,AMK,0.918288
+md-cnn,MD-CNN,train,1,CPM,0.893347
+md-cnn,MD-CNN,val,1,CPM,0.865727
+md-cnn,MD-CNN,train,2,CPM,0.881266
+md-cnn,MD-CNN,val,2,CPM,0.858525
+md-cnn,MD-CNN,train,3,CPM,0.891178
+md-cnn,MD-CNN,val,3,CPM,0.863041
+md-cnn,MD-CNN,train,4,CPM,0.889381
+md-cnn,MD-CNN,val,4,CPM,0.857645
+md-cnn,MD-CNN,train,5,CPM,0.869528
+md-cnn,MD-CNN,val,5,CPM,0.880400
+md-cnn,MD-CNN,train,1,EMB,0.967715
+md-cnn,MD-CNN,val,1,EMB,0.969702
+md-cnn,MD-CNN,train,2,EMB,0.968789
+md-cnn,MD-CNN,val,2,EMB,0.967834
+md-cnn,MD-CNN,train,3,EMB,0.969670
+md-cnn,MD-CNN,val,3,EMB,0.962480
+md-cnn,MD-CNN,train,4,EMB,0.970219
+md-cnn,MD-CNN,val,4,EMB,0.963076
+md-cnn,MD-CNN,train,5,EMB,0.968685
+md-cnn,MD-CNN,val,5,EMB,0.967503
+md-cnn,MD-CNN,train,1,INH,0.963685
+md-cnn,MD-CNN,val,1,INH,0.961538
+md-cnn,MD-CNN,train,2,INH,0.972028
+md-cnn,MD-CNN,val,2,INH,0.967104
+md-cnn,MD-CNN,train,3,INH,0.965868
+md-cnn,MD-CNN,val,3,INH,0.961052
+md-cnn,MD-CNN,train,4,INH,0.969094
+md-cnn,MD-CNN,val,4,INH,0.972023
+md-cnn,MD-CNN,train,5,INH,0.970353
+md-cnn,MD-CNN,val,5,INH,0.969959
+md-cnn,MD-CNN,train,1,LFX,0.950184
+md-cnn,MD-CNN,val,1,LFX,0.932875
+md-cnn,MD-CNN,train,2,LFX,0.947090
+md-cnn,MD-CNN,val,2,LFX,0.945329
+md-cnn,MD-CNN,train,3,LFX,0.950830
+md-cnn,MD-CNN,val,3,LFX,0.951478
+md-cnn,MD-CNN,train,4,LFX,0.951019
+md-cnn,MD-CNN,val,4,LFX,0.948480
+md-cnn,MD-CNN,train,5,LFX,0.946727
+md-cnn,MD-CNN,val,5,LFX,0.933374
+md-cnn,MD-CNN,train,1,MFX,0.941672
+md-cnn,MD-CNN,val,1,MFX,0.936988
+md-cnn,MD-CNN,train,2,MFX,0.937081
+md-cnn,MD-CNN,val,2,MFX,0.920371
+md-cnn,MD-CNN,train,3,MFX,0.945037
+md-cnn,MD-CNN,val,3,MFX,0.933371
+md-cnn,MD-CNN,train,4,MFX,0.940607
+md-cnn,MD-CNN,val,4,MFX,0.938643
+md-cnn,MD-CNN,train,5,MFX,0.934764
+md-cnn,MD-CNN,val,5,MFX,0.940593
+md-cnn,MD-CNN,train,1,OFX,0.953856
+md-cnn,MD-CNN,val,1,OFX,0.954124
+md-cnn,MD-CNN,train,2,OFX,0.955585
+md-cnn,MD-CNN,val,2,OFX,0.943492
+md-cnn,MD-CNN,train,3,OFX,0.950747
+md-cnn,MD-CNN,val,3,OFX,0.956855
+md-cnn,MD-CNN,train,4,OFX,0.957175
+md-cnn,MD-CNN,val,4,OFX,0.944427
+md-cnn,MD-CNN,train,5,OFX,0.955674
+md-cnn,MD-CNN,val,5,OFX,0.949834
+md-cnn,MD-CNN,train,1,PZA,0.944344
+md-cnn,MD-CNN,val,1,PZA,0.921040
+md-cnn,MD-CNN,train,2,PZA,0.943042
+md-cnn,MD-CNN,val,2,PZA,0.941575
+md-cnn,MD-CNN,train,3,PZA,0.946700
+md-cnn,MD-CNN,val,3,PZA,0.921890
+md-cnn,MD-CNN,train,4,PZA,0.940974
+md-cnn,MD-CNN,val,4,PZA,0.943120
+md-cnn,MD-CNN,train,5,PZA,0.932637
+md-cnn,MD-CNN,val,5,PZA,0.930203
+md-cnn,MD-CNN,train,1,RIF,0.978531
+md-cnn,MD-CNN,val,1,RIF,0.970373
+md-cnn,MD-CNN,train,2,RIF,0.975418
+md-cnn,MD-CNN,val,2,RIF,0.973860
+md-cnn,MD-CNN,train,3,RIF,0.977020
+md-cnn,MD-CNN,val,3,RIF,0.980719
+md-cnn,MD-CNN,train,4,RIF,0.978282
+md-cnn,MD-CNN,val,4,RIF,0.974082
+md-cnn,MD-CNN,train,5,RIF,0.977639
+md-cnn,MD-CNN,val,5,RIF,0.974633
+md-cnn,MD-CNN,train,1,SM,0.920031
+md-cnn,MD-CNN,val,1,SM,0.907930
+md-cnn,MD-CNN,train,2,SM,0.918244
+md-cnn,MD-CNN,val,2,SM,0.912200
+md-cnn,MD-CNN,train,3,SM,0.915804
+md-cnn,MD-CNN,val,3,SM,0.914244
+md-cnn,MD-CNN,train,4,SM,0.919540
+md-cnn,MD-CNN,val,4,SM,0.909081
+md-cnn,MD-CNN,train,5,SM,0.915986
+md-cnn,MD-CNN,val,5,SM,0.906989
+md-cnn-pub,MD-CNN (published weights),train,1,AMK,0.9023350881157355
+md-cnn-pub,MD-CNN (published weights),train,2,AMK,0.9089205875781614
+md-cnn-pub,MD-CNN (published weights),train,3,AMK,0.8986923048939092
+md-cnn-pub,MD-CNN (published weights),train,4,AMK,0.9014891362673143
+md-cnn-pub,MD-CNN (published weights),train,5,AMK,0.9009459951070002
+md-cnn-pub,MD-CNN (published weights),val,1,AMK,0.9028777712654438
+md-cnn-pub,MD-CNN (published weights),val,2,AMK,0.8766318499791508
+md-cnn-pub,MD-CNN (published weights),val,3,AMK,0.9177680405034465
+md-cnn-pub,MD-CNN (published weights),val,4,AMK,0.906428005007741
+md-cnn-pub,MD-CNN (published weights),val,5,AMK,0.9087488780510475
+md-cnn-pub,MD-CNN (published weights),train,1,CPM,0.8959646152336082
+md-cnn-pub,MD-CNN (published weights),train,2,CPM,0.8904244839867632
+md-cnn-pub,MD-CNN (published weights),train,3,CPM,0.8970742890795894
+md-cnn-pub,MD-CNN (published weights),train,4,CPM,0.8892054377699253
+md-cnn-pub,MD-CNN (published weights),train,5,CPM,0.8838023725391216
+md-cnn-pub,MD-CNN (published weights),val,1,CPM,0.872323181333782
+md-cnn-pub,MD-CNN (published weights),val,2,CPM,0.8945986875315497
+md-cnn-pub,MD-CNN (published weights),val,3,CPM,0.8682203152167817
+md-cnn-pub,MD-CNN (published weights),val,4,CPM,0.8997728419989904
+md-cnn-pub,MD-CNN (published weights),val,5,CPM,0.9219726288630883
+md-cnn-pub,MD-CNN (published weights),train,1,EMB,0.9617307420661079
+md-cnn-pub,MD-CNN (published weights),train,2,EMB,0.9615511242950268
+md-cnn-pub,MD-CNN (published weights),train,3,EMB,0.9633763118519216
+md-cnn-pub,MD-CNN (published weights),train,4,EMB,0.9626261841779084
+md-cnn-pub,MD-CNN (published weights),train,5,EMB,0.9619447294734651
+md-cnn-pub,MD-CNN (published weights),val,1,EMB,0.9643991484520732
+md-cnn-pub,MD-CNN (published weights),val,2,EMB,0.9650532844822539
+md-cnn-pub,MD-CNN (published weights),val,3,EMB,0.9576687411645628
+md-cnn-pub,MD-CNN (published weights),val,4,EMB,0.9607402381460959
+md-cnn-pub,MD-CNN (published weights),val,5,EMB,0.9634733059419252
+md-cnn-pub,MD-CNN (published weights),train,1,INH,0.9707516642513464
+md-cnn-pub,MD-CNN (published weights),train,2,INH,0.9702450891907362
+md-cnn-pub,MD-CNN (published weights),train,3,INH,0.9719529976980837
+md-cnn-pub,MD-CNN (published weights),train,4,INH,0.9698871016925591
+md-cnn-pub,MD-CNN (published weights),train,5,INH,0.9703746227084588
+md-cnn-pub,MD-CNN (published weights),val,1,INH,0.9701890845898451
+md-cnn-pub,MD-CNN (published weights),val,2,INH,0.9722817097328343
+md-cnn-pub,MD-CNN (published weights),val,3,INH,0.9654224111473816
+md-cnn-pub,MD-CNN (published weights),val,4,INH,0.9735944398516645
+md-cnn-pub,MD-CNN (published weights),val,5,INH,0.9716130086941266
+md-cnn-pub,MD-CNN (published weights),train,1,LFX,0.9070641155397449
+md-cnn-pub,MD-CNN (published weights),train,2,LFX,0.9056605934413932
+md-cnn-pub,MD-CNN (published weights),train,3,LFX,0.9024051764000149
+md-cnn-pub,MD-CNN (published weights),train,4,LFX,0.9022949081653482
+md-cnn-pub,MD-CNN (published weights),train,5,LFX,0.908437352895843
+md-cnn-pub,MD-CNN (published weights),val,1,LFX,0.8974803254635186
+md-cnn-pub,MD-CNN (published weights),val,2,LFX,0.9034026944110978
+md-cnn-pub,MD-CNN (published weights),val,3,LFX,0.9160572248086079
+md-cnn-pub,MD-CNN (published weights),val,4,LFX,0.9167036916889206
+md-cnn-pub,MD-CNN (published weights),val,5,LFX,0.8921702569281199
+md-cnn-pub,MD-CNN (published weights),train,1,MFX,0.9312429150472489
+md-cnn-pub,MD-CNN (published weights),train,2,MFX,0.9344079765585948
+md-cnn-pub,MD-CNN (published weights),train,3,MFX,0.9313997419478652
+md-cnn-pub,MD-CNN (published weights),train,4,MFX,0.9311688953766841
+md-cnn-pub,MD-CNN (published weights),train,5,MFX,0.9288421807100317
+md-cnn-pub,MD-CNN (published weights),val,1,MFX,0.9322378250993063
+md-cnn-pub,MD-CNN (published weights),val,2,MFX,0.9193443349821951
+md-cnn-pub,MD-CNN (published weights),val,3,MFX,0.9313739244294801
+md-cnn-pub,MD-CNN (published weights),val,4,MFX,0.932242954233695
+md-cnn-pub,MD-CNN (published weights),val,5,MFX,0.9416035353535352
+md-cnn-pub,MD-CNN (published weights),train,1,OFX,0.9380514161790487
+md-cnn-pub,MD-CNN (published weights),train,2,OFX,0.9390030106693148
+md-cnn-pub,MD-CNN (published weights),train,3,OFX,0.9370625441811709
+md-cnn-pub,MD-CNN (published weights),train,4,OFX,0.9403760110537954
+md-cnn-pub,MD-CNN (published weights),train,5,OFX,0.9396575224758748
+md-cnn-pub,MD-CNN (published weights),val,1,OFX,0.9417764438676184
+md-cnn-pub,MD-CNN (published weights),val,2,OFX,0.938330180030818
+md-cnn-pub,MD-CNN (published weights),val,3,OFX,0.9460866540534567
+md-cnn-pub,MD-CNN (published weights),val,4,OFX,0.932247461598542
+md-cnn-pub,MD-CNN (published weights),val,5,OFX,0.9355929445456912
+md-cnn-pub,MD-CNN (published weights),train,1,PZA,0.9410676946948235
+md-cnn-pub,MD-CNN (published weights),train,2,PZA,0.9354782238404148
+md-cnn-pub,MD-CNN (published weights),train,3,PZA,0.9412465936258311
+md-cnn-pub,MD-CNN (published weights),train,4,PZA,0.9368396231672452
+md-cnn-pub,MD-CNN (published weights),train,5,PZA,0.9397529438317461
+md-cnn-pub,MD-CNN (published weights),val,1,PZA,0.9305495283176328
+md-cnn-pub,MD-CNN (published weights),val,2,PZA,0.952515750563593
+md-cnn-pub,MD-CNN (published weights),val,3,PZA,0.9294766738265464
+md-cnn-pub,MD-CNN (published weights),val,4,PZA,0.9469640472819995
+md-cnn-pub,MD-CNN (published weights),val,5,PZA,0.9352585371517373
+md-cnn-pub,MD-CNN (published weights),train,1,RIF,0.9780787209555587
+md-cnn-pub,MD-CNN (published weights),train,2,RIF,0.977314337382766
+md-cnn-pub,MD-CNN (published weights),train,3,RIF,0.9757583812497401
+md-cnn-pub,MD-CNN (published weights),train,4,RIF,0.9778731030482204
+md-cnn-pub,MD-CNN (published weights),train,5,RIF,0.977506756173732
+md-cnn-pub,MD-CNN (published weights),val,1,RIF,0.9741672284013032
+md-cnn-pub,MD-CNN (published weights),val,2,RIF,0.9772526197260777
+md-cnn-pub,MD-CNN (published weights),val,3,RIF,0.9834261684931553
+md-cnn-pub,MD-CNN (published weights),val,4,RIF,0.975062349709283
+md-cnn-pub,MD-CNN (published weights),val,5,RIF,0.9765233993371945
+md-cnn-pub,MD-CNN (published weights),train,1,SM,0.9208942537388285
+md-cnn-pub,MD-CNN (published weights),train,2,SM,0.9219219219219219
+md-cnn-pub,MD-CNN (published weights),train,3,SM,0.919943956600848
+md-cnn-pub,MD-CNN (published weights),train,4,SM,0.9232962211373725
+md-cnn-pub,MD-CNN (published weights),train,5,SM,0.9225316930922479
+md-cnn-pub,MD-CNN (published weights),val,1,SM,0.9251436398014827
+md-cnn-pub,MD-CNN (published weights),val,2,SM,0.9209203919144782
+md-cnn-pub,MD-CNN (published weights),val,3,SM,0.9286509744831344
+md-cnn-pub,MD-CNN (published weights),val,4,SM,0.9155922609840171
+md-cnn-pub,MD-CNN (published weights),val,5,SM,0.9184801324745931

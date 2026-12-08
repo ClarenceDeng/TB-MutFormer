@@ -1,0 +1,7 @@
+"source_section","metric","value"
+"af_summary","observed_events",1443926
+"af_summary","low_af_events",337662
+"af_summary","low_af_event_fraction",0.233849934137899
+"af_summary","samples_with_non_wt_events",25836
+"af_summary","samples_with_any_low_af_event",19934
+"af_summary","low_af_sample_fraction",0.771559064870723

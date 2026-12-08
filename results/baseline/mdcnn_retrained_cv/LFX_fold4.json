@@ -1,0 +1,17 @@
+{
+  "drug": "LFX",
+  "fold": 4,
+  "n_train": 11023,
+  "n_val": 3062,
+  "n_val_R": 613,
+  "n_val_S": 2449,
+  "auroc": 0.94848,
+  "epochs_run": 100,
+  "best_epoch": 85,
+  "best_val_loss": 0.08498398214578629,
+  "seconds": 1001.3,
+  "split_json": "/mnt/data/dengjiale/TBGF-main/experiments/comparing_3_exps_260712/shared_split/LFX_final_fold4of5.json",
+  "auroc_train": 0.951019,
+  "auroc_val_recheck": 0.948489,
+  "val_recheck_matches": false
+}

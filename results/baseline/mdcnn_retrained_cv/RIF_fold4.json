@@ -1,0 +1,17 @@
+{
+  "drug": "RIF",
+  "fold": 4,
+  "n_train": 16609,
+  "n_val": 4614,
+  "n_val_R": 1519,
+  "n_val_S": 3095,
+  "auroc": 0.974082,
+  "epochs_run": 100,
+  "best_epoch": 86,
+  "best_val_loss": 0.07638172060251236,
+  "seconds": 1657.9,
+  "split_json": "/mnt/data/dengjiale/TBGF-main/experiments/comparing_3_exps_260712/shared_split/RIF_final_fold4of5.json",
+  "auroc_train": 0.978282,
+  "auroc_val_recheck": 0.974081,
+  "val_recheck_matches": true
+}

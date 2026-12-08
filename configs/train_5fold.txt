@@ -1,0 +1,19 @@
+# Five-fold cross-validation on the development cohort.
+# VARIANT is fullaf or afge75; FOLD is 1..5.
+# For VARIANT=afge75, append: --mutation_af_min 0.75 --mutation_af_filter_missing drop
+# Replace DRUG with one of the 18 drugs listed in PARAMETERS.md.
+
+python -u code/tbmutformer/main.py \
+    --drug DRUG \
+    --dataset final \
+    --data_root ${TBGF_ROOT}/data \
+    --label_file ${TBGF_ROOT}/data/final_result.csv \
+    --epochs 20 \
+    --fixed_epochs 20 \
+    --exp_root ${TBGF_ROOT}/models/VARIANT_5fold \
+    --split_ids_file ${TBGF_ROOT}/data/splits/DRUG_final_foldFOLDof5.json \
+    --output_suffix _VARIANT_alpha0_noaux_mic010_foldFOLDof5 \
+    --skip_internal_post_eval \
+    --disable_lineage_aux \
+    --disable_disruption_aux \
+    --mic_aux_weight 0.1

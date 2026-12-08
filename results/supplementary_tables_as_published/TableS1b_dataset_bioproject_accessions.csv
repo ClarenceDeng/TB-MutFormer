@@ -1,0 +1,20 @@
+cohort,BioProject,n_strains,n_with_any_drug_label,source_tags
+main,PRJEB25991,2514,2514,global;who;who/global
+main,PRJEB41116,2478,2478,cryptic/global;cryptic/who/global;global;who/global
+main,PRJNA355614,1272,1272,who
+main,PRJNA282721,1181,1181,who
+main,PRJEB9680,922,922,who;who/global
+main,PRJEB2221,302,302,who
+main,PRJEB26000,220,220,global;who/global
+main,PRJEB6273,174,174,who;who/global
+main,PRJEB21809,100,100,who;who/global
+main,PRJEB7727,59,59,who
+main,PRJNA302362,48,48,who/global
+main,PRJEB7281,43,43,who
+main,PRJEB25971,28,28,who/global
+main,PRJNA413593,26,26,who
+main,PRJNA390471,18,18,who
+main,PRJNA401515,17,17,who/global
+main,PRJEB25999,8,8,global;who/global
+external,PRJEB2138,841,841,who;who/global
+main,"(CRyPTIC/compendium, no single accession)",15496,15496,see TableS6a

@@ -1,0 +1,12 @@
+{
+  "split": "external_2138",
+  "n_runs": 841,
+  "n_drugs": 10,
+  "macro": {
+    "MDCNN_A": 0.8195,
+    "MDCNN_official": 0.8392,
+    "TBGF_fullaf": 0.857
+  },
+  "train_cohort": "data/splits/*_final_fulltrain_all.json (PRJEB2138 excluded)",
+  "contamination": 0
+}

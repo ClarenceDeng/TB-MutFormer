@@ -1,0 +1,17 @@
+{
+  "drug": "SM",
+  "fold": 3,
+  "n_train": 5474,
+  "n_val": 1521,
+  "n_val_R": 583,
+  "n_val_S": 938,
+  "auroc": 0.914244,
+  "epochs_run": 94,
+  "best_epoch": 79,
+  "best_val_loss": 0.1706477403640747,
+  "seconds": 511.8,
+  "split_json": "/mnt/data/dengjiale/TBGF-main/experiments/comparing_3_exps_260712/shared_split/SM_final_fold3of5.json",
+  "auroc_train": 0.915804,
+  "auroc_val_recheck": 0.914244,
+  "val_recheck_matches": true
+}
